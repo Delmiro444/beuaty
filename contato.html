@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato - TechTroca</title>
+  <style>
+    body {
+      background: linear-gradient(rgba(0, 0, 0, 0.6)), url('img10.jpg') no-repeat center center fixed;
+      background-size: cover;
+      color: #fefefe;
+      font-family: sans-serif;
+     
+      padding: 40px;
+      line-height: 1.6;
+    }
+    h1 {
+      color: hotpink;
+    }
+    label, input, textarea {
+      display: block;
+      width: 100%;
+      margin: 10px 0;
+    }
+    input, textarea {
+      padding: 10px;
+      border: none;
+      border-radius: 6px;
+    }
+    button {
+      background: hotpink;
+      color: #fff;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 6px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    .btn {
+      background-color: #c71585;
+      border: none;
+      padding: 12px 24px;
+      text-align: center;
+      font-weight: 600;
+      border-radius: 0 5px 5px 0;
+      cursor: pointer;
+      color: #fff;
+      transition: background 0.3s ease;
+    }
+    .final{
+      text-align: center;
+      gap: 10px;
+      line-height: 1.6;
+    }
+    .whatsapp-float {
+  position: fixed;
+  width: 60px;
+  height: 60px;
+  bottom: 20px;
+  right: 20px;
+  background-color: #25D366;
+  color: #fff;
+  border-radius: 50px;
+  text-align: center;
+  box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.3);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.3s ease;
+}
+
+.whatsapp-float:hover {
+  background-color: #1ebc5c;
+}
+
+.whatsapp-float img {
+  width: 30px;
+  height: 30px;
+}
+  </style>
+</head>
+<body>
+  <h1>Entre em Contato</h1>
+  <p>Tem alguma dúvida, sugestão ou problema? Fale conosco abaixo:</p>
+
+  <form action="mailto:delmirobartolomeu444@gmail.com" method="post" enctype="text/plain">
+    <label for="nome">Nome:</label>
+    <input type="text" name="nome" id="nome" required>
+
+    <label for="email">Email:</label>
+    <input type="email" name="email" id="email" required>
+
+    <label for="mensagem">Mensagem:</label>
+    <textarea name="mensagem" id="mensagem" rows="5" required></textarea>
+
+    <button type="submit">Enviar</button>
+  </form>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+ <div class="final">
+    <a href="index.html"  style="background:hotpink; color: #ffffff; padding:12px 28px; text-align: start; margin: auto; border-radius:30px; font-weight:600; align-items: center;  text-decoration:none;"><strong>Voltar ao principio</strong></a>
+ </div>
+ <a href="https://wa.me/244912345678" class="whatsapp-float" target="_blank" title="Fale conosco no WhatsApp">
+  <img src="https://img.icons8.com/ios-filled/50/ffffff/whatsapp.png" alt="WhatsApp" />
+</a>
+</body>
+</html>

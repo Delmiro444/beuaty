@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agendar o seu lugar</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<style>
+    /* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  color: #333;
+  background:linear-gradient(rgba(0, 0, 0, 0.6)), url('salão.jpg') no-repeat center center fixed;
+  background-size: cover;
+  line-height: 1.6;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Cabeçalho */
+.top-header {
+  background-color: blue;
+  color: #fff;
+  padding: 20px 0;
+}
+</style>
+<body>
+  <br>
+  <br>
+
+  
+
+ 
+  <section style="
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 40px 30px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  color: #fff;
+  font-family: Arial, sans-serif;
+">
+  <h2 style="
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #ffeef7;
+  ">
+  
+    Agende Seu Horário no Salão ✨
+  </h2>
+
+  <!-- Nome -->
+  <label for="nome" style="display:block; margin: 15px 0 5px;">Seu Nome</label>
+  <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required
+    style="
+      width: 100%;
+      padding: 12px 15px;
+      border: none;
+      border-radius: 10px;
+      background: rgba(255,255,255,0.2);
+      color: #fff;
+      margin-bottom: 20px;
+      backdrop-filter: blur(5px);
+    ">
+
+  <!-- Serviço -->
+  <label style="display:block; margin: 15px 0 5px;">Qual serviço deseja?</label>
+  <select required
+    style="
+      width: 100%;
+      padding: 12px 15px;
+      border: none;
+      border-radius: 10px;
+      background: #ffffff;
+      color: hotpink;
+      margin-bottom: 20px;
+      backdrop-filter: blur(5px);
+    ">
+    <option value="">Selecione um serviço</option>
+    <option value="corte">Corte de cabelo feminino</option>
+    <option value="manicure">Manicure/Pedicure</option>
+    <option value="maquiagem">Maquiagem</option>
+    <option value="tratamento">Tratamento capilar</option>
+  </select>
+
+  <!-- Preferência de Horário -->
+  <label style="display:block; margin: 15px 0 5px;">Preferência de Horário</label>
+  <div style="display: flex; justify-content: center; flex-wrap: wrap; gap: 15px; margin-bottom: 20px;">
+    <label style="cursor: pointer;">
+      <input type="radio" name="horario" value="manha" style="accent-color: hotpink; transform: scale(1.2); margin-right: 5px;"> Manhã
+    </label>
+    <label style="cursor: pointer;">
+      <input type="radio" name="horario" value="tarde" style="accent-color: hotpink; transform: scale(1.2); margin-right: 5px;"> Tarde
+    </label>
+    <label style="cursor: pointer;">
+      <input type="radio" name="horario" value="noite" style="accent-color: hotpink; transform: scale(1.2); margin-right: 5px;"> Noite
+    </label>
+  </div>
+
+  <!-- Observações -->
+  <label for="obs" style="display:block; margin: 15px 0 5px;">Observações</label>
+  <textarea id="obs" rows="4" placeholder="Algum detalhe extra?" 
+    style="
+      width: 100%;
+      padding: 12px 15px;
+      border: none;
+      border-radius: 10px;
+      background: rgba(255,255,255,0.2);
+      color: #fff;
+      margin-bottom: 20px;
+      backdrop-filter: blur(5px);
+    "></textarea>
+
+  <!-- Botão Enviar -->
+  <button type="submit" style="
+    padding: 12px 30px;
+    background: hotpink;
+    border: none;
+    border-radius: 30px;
+    color: white;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  "
+    onmouseover="this.style.background='#d4145a'; this.style.transform='translateY(-3px)';"
+    onmouseout="this.style.background='hotpink'; this.style.transform='none';">
+    Reservar Horário
+  </button>
+</section>
+
+
+       
+ 
+  <br>
+ <br>
+ <br>
+</body>
+</html>
